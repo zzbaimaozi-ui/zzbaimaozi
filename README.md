@@ -24,7 +24,7 @@
 
 ### 技术与工具栈
 
-`WordPress` `Bricks Builder` `Elementor` `Core Framework` `JetEngine` `ACF` `WPML` `PHP` `CSS` `JavaScript` `Google Search Console`
+`WordPress``谷歌SEO` `WPML` `GEO`
 
 ---
 
